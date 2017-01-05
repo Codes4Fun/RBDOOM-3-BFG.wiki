@@ -1,10 +1,10 @@
 Welcome to the RBDOOM-3-BFG wiki!
 
-This page is under construction, I need to provide actual links to folders and such :/
+**This page is under construction**, I need to provide actual links to folders and such :/
 
 ## FAQ
 * [A Level fails to Load!](a-level-fails-to-load)
-* [Not Output to the Headset!](no-output-to-the-headset]
+* [No Output to the Headset!](no-output-to-the-headset)
 * [Infinite Flashlight?](infinite-flashlight)
 * [Console and Config files?](console-and-config-files)
 
